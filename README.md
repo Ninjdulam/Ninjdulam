@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Ninjdulam 👋
 
-<!--
-**Ninjdulam/Ninjdulam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student from Mongolia 🇲🇳, learning to become a full-stack developer.
 
-Here are some ideas to get you started:
+## 🌱 Currently learning
+- HTML, CSS, JavaScript
+- React & TypeScript
+- Node.js, Express, PostgreSQL
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎯 Goals
+- Build real full-stack projects
+- Find an internship / junior developer role
+
+## 📫 Contact
+- Email: nninjee8@gmail.com
+- LinkedIn: https://www.facebook.com/share/1LvyhAnD6G/?mibextid=wwXIfr
